@@ -197,7 +197,7 @@ function startGame() {
         } } };
     const RESET_TOKEN = 'r6';
     const KEY = c => 'mq_cairo_' + RESET_TOKEN + '_' + c;
-    const ISSUED = ['1738351', '9409150'];
+    const ISSUED = ['1738351', '9409150', '2507720'];
     let S = null, timer = null, locked = false, current = null;
     /* ---- map ---- */
     const MAPSZ = { cm1: [820, 886], cm2: [820, 988] };
